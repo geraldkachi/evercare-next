@@ -27,8 +27,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # local env files
-.env.local
-.env
 key
 
 # vercel
@@ -37,3 +35,4 @@ key
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+config.bat
